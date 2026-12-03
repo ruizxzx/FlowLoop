@@ -1,5 +1,13 @@
 # FlowLoop — Prompt Automator for ChatGPT
 
+**Stop babysitting ChatGPT. Let FlowLoop keep it going.**
+
+[Download FlowLoop](docs/downloads/flowloop-v1.9.zip) |
+[Official Website](https://ruizxzx.github.io/FlowLoop-ChatGPT-Prompt-Automator/) |
+[Documentation](docs/guide.html)
+
+# FlowLoop — Prompt Automator for ChatGPT
+
 Free, independent, local-first AI workflow automation extension for Chromium browsers. This repository packages the v1.9 timed-batch build of Local Auto Continue. The website is a separate static site in `docs/`. No affiliation with OpenAI or Significant Gravitas' AutoGPT project is claimed.
 
 ## Install
