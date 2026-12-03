@@ -33,4 +33,4 @@ v2.1 is a development preview based on the v1.9 engine reported working for the 
 
 ## License
 
-MIT. See `LICENSE`. Contributions welcome; report bugs using a minimal, sanitized reproduction.
+MIT. See [LICENSE](LICENSE). Original copyright notices are retained. The official project is maintained by [@ruizxzx](https://github.com/ruizxzx). See [branding guidelines](TRADEMARK.md), [contribution rules](CONTRIBUTING.md) and [security reporting](SECURITY.md). Contributions welcome; report ordinary bugs using a minimal, sanitized reproduction.
