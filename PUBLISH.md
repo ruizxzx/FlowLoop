@@ -1,32 +1,17 @@
-# Publish the repository and free website
+# Publishing FlowLoop
 
-This package is ready for publication, but no remote repository or website has been created. FlowLoop is the independent product name; “Prompt Automator for ChatGPT” describes compatibility. The product uses independent branding and is not affiliated with OpenAI. Check name availability and trademark requirements before public distribution.
+The public repository is [ruizxzx/FlowLoop](https://github.com/ruizxzx/FlowLoop). GitHub Pages publishes the `main` branch from `/docs` at https://ruizxzx.github.io/FlowLoop/ . The extension is independent and not affiliated with OpenAI.
 
-## GitHub CLI (Windows PowerShell)
+## Release v2.1.0
 
-Install Git and GitHub CLI if needed, authenticate (`gh auth login`), and open PowerShell in the extracted `flowloop` folder. Confirm `gh api user --jq .login` returns your intended account before publishing. Inspect all files before making them public. Then:
+The manual-install archive is `docs/downloads/flowloop-v2.1.zip`. The root-manifest store package is `docs/downloads/flowloop-v2.1-edge-store.zip`. Checksums are in `docs/downloads/SHA256SUMS.txt`.
 
-```powershell
-git init -b main
-git add .
-git commit -m "Initial open-source release v1.9"
-gh repo create ruizxzx/flowloop --public --source=. --remote=origin --push --description "Free local-first AI workflow automation extension"
-```
-
-If the proposed repository name is unavailable, choose another and replace it in the commands. If a repository already exists, do not overwrite it; inspect it first. If Git asks for author information, configure your preferred Git identity.
-
-## GitHub Pages
-
-Open your new repository > Settings > Pages. Under Build and deployment, select Deploy from a branch, choose `main`, choose `/docs`, and Save. The expected URL for the proposed repository is `https://ruizxzx.github.io/flowloop/`. This address is not live until GitHub confirms deployment. Pages is free for public repositories, subject to GitHub service limits. Alternatively, upload the `docs/` directory to a static host.
-
-## GitHub release (optional)
-
-Once the repository exists, run:
+To create a GitHub Release after reviewing the current main branch, use the GitHub Releases UI or run:
 
 ```powershell
-gh release create v1.9.0 docs/downloads/flowloop-v1.9.zip docs/downloads/SHA256SUMS.txt --title "v1.9.0 — Timed batch preview" --notes "Local-first development preview. Timed uploads skip individual file verification."
+gh release create v2.1.0 docs/downloads/flowloop-v2.1.zip docs/downloads/flowloop-v2.1-edge-store.zip docs/downloads/SHA256SUMS.txt --repo ruizxzx/FlowLoop --target main --title "FlowLoop v2.1 — UI and developer support" --notes "Redesigned UI, optional developer support links, and unchanged timed-batch automation engine. Local simulation tests passed; live compatibility and store certification remain unverified."
 ```
 
 ## Browser stores
 
-The website uses honest manual-install download buttons. Do not claim Chrome Web Store or Edge Add-ons availability until the appropriate developer account, listing, review, and actual store URL exist. Before submitting, review branding, extension permissions, privacy disclosures, and store policies.
+Use the store package and review branding, permissions, privacy disclosures and policies. Do not claim store availability before certification and a verified listing URL. Existing unpacked users should back up their workflows and update in place.

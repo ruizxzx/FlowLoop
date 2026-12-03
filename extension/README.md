@@ -1,4 +1,8 @@
-# FlowLoop 1.9 — timed batch mode
+# FlowLoop 2.1 — Optional developer support
+
+Adds a user-initiated Razorpay support link to the toolbar popup, floating panel and dashboard. No payment integration, automatic checkout, permission changes or automation changes.
+
+# FlowLoop 2.0 — interface refresh + timed batch mode
 
 **Update in place:** export a backup with file bytes; stop all workflows; replace files in the existing extension folder; reload in chrome://extensions. Do not uninstall. The supplied 1.7.2 archive had a zero-byte manifest; this version restores a valid MV3 manifest.
 
@@ -14,7 +18,7 @@ Free, local-first Chromium extension. Source is included; this build is not publ
 ## Install / update
 1. Stop existing automation and export a file-inclusive backup. For v1.3/v1.4 upgrades, KEEP the existing installed extension and folder: replace the files in that folder with the new package contents, then click Reload on its existing card. Do not remove or reinstall it, as this may erase its storage. Disable competing automation extensions. For a fresh installation, use step 2.
 2. Extract the ZIP. Go to `chrome://extensions` (or `edge://extensions`), enable Developer mode, click Load unpacked, select `auto-continue-local` (the folder containing manifest.json).
-3. Refresh ChatGPT. Click the extension toolbar icon (pin it if necessary) or use the floating FlowLoop panel → Workflow manager.
+3. Refresh ChatGPT. Click the extension toolbar icon (pin it if necessary), then Open workflow manager, or use the floating FlowLoop panel → Workflow manager.
 4. Chrome may warn about permissions: this extension reads ChatGPT page controls and opted-in context, stores workflows/files locally, creates/reloads ChatGPT tabs, schedules local health checks, and posts desktop notifications. No external server, credentials, or API key is required.
 
 ## Set up a project workflow
@@ -78,3 +82,7 @@ Click Inspect page controls on the floating panel; the log gives detected contro
 
 ## 1.7.2
 - Structure-independent label check (counts filename labels anywhere in the composer) and an "Attachment DOM report" line in the log whenever verification fails.
+
+## 2.0 interface update
+
+New toolbar popup, redesigned floating panel and workflow manager, light/dark system theme, matching FlowLoop icons, and optional developer links. The v1.9 automation engine, storage keys and timed upload settings remain unchanged. Links are opened only on user action. No new permissions. Back up before updating; preserve the existing extension installation to retain local files.
