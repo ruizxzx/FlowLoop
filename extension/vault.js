@@ -1,0 +1,6 @@
+(function(g){'use strict';
+function db(){return new Promise((res,rej)=>{const r=indexedDB.open('local-auto-continue-vault',1);r.onupgradeneeded=()=>r.result.createObjectStore('files',{keyPath:'id'});r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function op(mode,fn){const d=await db();return new Promise((res,rej)=>{const tx=d.transaction('files',mode),r=fn(tx.objectStore('files'));tx.oncomplete=()=>{d.close();res(r.result);};tx.onerror=()=>{d.close();rej(tx.error);};tx.onabort=()=>{d.close();rej(tx.error||Error('Storage aborted'));};});}
+const put=f=>op('readwrite',s=>s.put(f)); const get=id=>op('readonly',s=>s.get(id));const remove=id=>op('readwrite',s=>s.delete(id));const all=()=>op('readonly',s=>s.getAll());
+async function add(workflow,file,mode='always',optional=false){const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await file.arrayBuffer())),x=>x.toString(16).padStart(2,'0')).join('');const name=file.name;const id=workflow+':'+hash+':'+name;const old=await get(id);if(old)return old;const f={id,workflow,name,path:file.webkitRelativePath||name,size:file.size,type:file.type,lastModified:file.lastModified,hash,mode,optional,blob:file};await put(f);return f;}
+const meta=f=>{const {blob,...m}=f;return m;};g.Vault={put,get,remove,all,add,meta};})(globalThis);

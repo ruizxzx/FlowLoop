@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "FlowLoop",
+  "version": "1.9.0",
+  "description": "Prompt automator for ChatGPT: local workflows, project migration, file vault and recovery.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "tabs",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "FlowLoop \u2014 Workflow Manager",
+    "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "options_page": "dashboard.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "core.js",
+        "continue.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}
