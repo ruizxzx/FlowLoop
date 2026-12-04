@@ -2,7 +2,7 @@
 
 **Stop babysitting ChatGPT. Let FlowLoop keep it going.**
 
-[Download FlowLoop](docs/downloads/flowloop-v2.1.zip) |
+**[Get on Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/flowloop/ilkiknkcfogchchcmobceifdbpododcb)** · [Manual ZIP](docs/downloads/flowloop-v2.1.zip) |
 [Official Website](https://ruizxzx.github.io/FlowLoop/) |
 [Documentation](docs/guide.html) | [♡ Support developer](https://razorpay.me/@krishficient)
 
@@ -10,7 +10,9 @@ Free, independent, local-first AI workflow automation extension for Chromium bro
 
 ## Install
 
-Download `docs/downloads/flowloop-v2.1.zip`, extract, and load the `auto-continue-local` folder through Developer mode in `chrome://extensions` or `edge://extensions`. Existing users should back up workflows and update their existing installation in place. The download includes the full extension source.
+**Microsoft Edge — recommended:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/flowloop/ilkiknkcfogchchcmobceifdbpododcb). Open the listing in Edge, click Get, confirm the permissions and refresh ChatGPT.
+
+**Chrome or manual Edge installation:** Download `docs/downloads/flowloop-v2.1.zip`, extract, and load the `auto-continue-local` folder through Developer mode in `chrome://extensions` or `edge://extensions`. Existing unpacked users should back up workflows and update in place, or import and verify a file-inclusive backup before removing their old installation when switching to the store version. Avoid running two copies at once. The download includes the full extension source.
 
 ## Features
 - Modern toolbar popup, floating panel and workflow manager with optional developer and community links.
@@ -25,11 +27,11 @@ Download `docs/downloads/flowloop-v2.1.zip`, extract, and load the `auto-continu
 
 ## Website
 
-Open `docs/index.html` locally, or serve `docs/` with any static host. GitHub Pages can publish `main` / `/docs`. See `PUBLISH.md`. The site links to the actual local release archive and checksum. No browser store listing exists yet.
+Open `docs/index.html` locally, or serve `docs/` with any static host. GitHub Pages can publish `main` / `/docs`. See `PUBLISH.md`. The site links to the actual local release archive and checksum. The official Microsoft Edge Add-ons listing is live; Chrome Web Store availability is not announced.
 
 ## Release status
 
-v2.1 is a development preview based on the v1.9 engine reported working for the original user's workflow. The v2.1 interface has passed local simulation tests; broader live compatibility and store certification remain unverified. It is not certified for all accounts, browser profiles or platform UI variants. Respect service limits and review actual uploads and high-impact actions. MAX features are described as planned in `docs/roadmap.html`.
+v2.1 is a development preview based on the v1.9 engine reported working for the original user's workflow. The v2.1 interface has passed local simulation tests; broader live compatibility remains unverified. Version 2.1.0 is available on Microsoft Edge Add-ons. It is not certified for all accounts, browser profiles or platform UI variants. Respect service limits and review actual uploads and high-impact actions. MAX features are described as planned in `docs/roadmap.html`.
 
 ## License
 
