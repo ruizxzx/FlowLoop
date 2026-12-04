@@ -13,9 +13,11 @@ For an interrupted migration with files already attached, choose **Review existi
 
 # Local Auto Continue 1.7.2 — development preview
 
-Free, local-first Chromium extension. Source is included; this build is not published in a store. **Not yet certified on the live ChatGPT website.** Do not rely on unattended execution until you have tested your own browser and workflow.
+Free, local-first Chromium extension. Source is included; v2.1.0 is available on [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/flowloop/ilkiknkcfogchchcmobceifdbpododcb). **Not yet certified on the live ChatGPT website.** Do not rely on unattended execution until you have tested your own browser and workflow.
 
 ## Install / update
+
+For a new Edge installation, use the [official Microsoft Edge Add-ons listing](https://microsoftedge.microsoft.com/addons/detail/flowloop/ilkiknkcfogchchcmobceifdbpododcb). For an existing unpacked installation, back up all workflows and file bytes before switching; verify imports before removing the old copy and do not run both copies simultaneously. The steps below apply to manual installation.
 1. Stop existing automation and export a file-inclusive backup. For v1.3/v1.4 upgrades, KEEP the existing installed extension and folder: replace the files in that folder with the new package contents, then click Reload on its existing card. Do not remove or reinstall it, as this may erase its storage. Disable competing automation extensions. For a fresh installation, use step 2.
 2. Extract the ZIP. Go to `chrome://extensions` (or `edge://extensions`), enable Developer mode, click Load unpacked, select `auto-continue-local` (the folder containing manifest.json).
 3. Refresh ChatGPT. Click the extension toolbar icon (pin it if necessary), then Open workflow manager, or use the floating FlowLoop panel → Workflow manager.
@@ -69,7 +71,7 @@ Click Inspect page controls on the floating panel; the log gives detected contro
 - Live ChatGPT project migration, attachment upload, background tabs, quota notices, browser restart, and timeouts still require live testing. Interface changes and localization can make detection fail. Automatic upload uses standard file input and visible filename/progress checks; it cannot prove server-side ingestion. Unsupported attachment controls pause. This preview is not a guaranteed autonomous runner. Manual review of changes remains essential.
 
 ## Source layout
-`core.js` validation/classification, `worker.js` persisted workflow coordinator, `continue.js` page adapter, `vault.js` local files, `dashboard.*` settings/manager. No npm installation or bundling is required to load the extension. Suggested license: MIT; see LICENSE. No store publication or repository creation has occurred.
+`core.js` validation/classification, `worker.js` persisted workflow coordinator, `continue.js` page adapter, `vault.js` local files, `dashboard.*` settings/manager. No npm installation or bundling is required to load the extension. Suggested license: MIT; see LICENSE. The official repository and Edge Add-ons listing are available.
 
 ## v1.7 changes
 - In addition to exact filenames and individual card tracking, the engine records the attachment group as each uniquely named upload is confirmed. It checks group count, order, compatible labels and retained card nodes (or unique stable IDs/preview URLs) immediately before startup. The persisted upload journal by itself cannot authorize submission. This session-local fallback does not certify server-side attachment readability.

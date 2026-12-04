@@ -6,6 +6,7 @@ FlowLoop is an independent open-source project maintained through the GitHub acc
 
 - Repository: https://github.com/ruizxzx/FlowLoop
 - Website: https://ruizxzx.github.io/FlowLoop/
+- Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/flowloop/ilkiknkcfogchchcmobceifdbpododcb
 - Releases: https://github.com/ruizxzx/FlowLoop/releases
 - Optional developer support: https://razorpay.me/@krishficient
 
