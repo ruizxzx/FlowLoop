@@ -8,7 +8,7 @@ Do not disclose credentials, private workflow data, tokens, cookies or exploit d
 
 ## Safe installation
 
-Download official builds from the [project website](https://ruizxzx.github.io/FlowLoop/) or [GitHub releases](https://github.com/ruizxzx/FlowLoop/releases). Compare the SHA-256 checksum where provided. Review the extension permissions and be cautious of unofficial builds or misleading donation links.
+Download official builds from the [project website](https://ruizxzx.github.io/FlowLoop/) [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/flowloop/ilkiknkcfogchchcmobceifdbpododcb) or [GitHub releases](https://github.com/ruizxzx/FlowLoop/releases). Compare the SHA-256 checksum where provided. Review the extension permissions and be cautious of unofficial builds or misleading donation links.
 
 FlowLoop is a development preview and can operate on user-selected chats and files. Use least privilege and human approval for consequential actions.
 
